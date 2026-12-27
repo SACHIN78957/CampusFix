@@ -1,8 +1,8 @@
 # CampusFix
 
-An AI-assisted campus issue reporting and resolution portal.
+AI-assisted campus issue reporting and resolution portal.
 
-CampusFix helps students report campus problems, lets staff manage assigned issues, and gives administrators a central view of issue progress.
+This project helps students report campus issues, staff manage them, and administrators track their resolution.
 
 ## Project status
 
